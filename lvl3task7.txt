@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+    cout << "ededleri daxil edin (bitirmek ucun 0 daxil edin): ";
+    while (true) {
+        cin >> n;
+        if (n == 0) break; //
+        sum += n;
+    }
+    cout << "cem: " << sum;
+}

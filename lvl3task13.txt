@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, temp, ters = 0;
+    cin >> n;
+    temp = n;
+
+    while (n) {
+        ters = ters * 10 + n % 10;
+        n /= 10;
+    }
+
+    cout << "Tersi: " << ters << endl;
+    if (temp == ters)
+        cout << "Palindromdur";
+    else
+        cout << "Palindrom deyil";
+}
